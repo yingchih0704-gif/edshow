@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>教育科技展｜觀展規劃學習單（小組｜六大策展角度）</title>
+<style>
+  :root{--bg:#111;--fg:#fff;--muted:#6b6b6b;--accent:#0ea5e9;}
+  html,body{margin:0;padding:0;font-family:"微軟正黑體","Noto Sans TC",system-ui,-apple-system,Segoe UI,Roboto,Arial,"PingFang TC","Heiti TC",sans-serif;background:#f6f7f9;color:#1f2328;}
+  header{background:var(--bg);color:var(--fg);padding:26px 18px;}
+  header h1{margin:0;font-size:26px;letter-spacing:.3px;}
+  header p{margin:6px 0 0;color:#cfcfcf;}
+  main{max-width:1040px;margin:22px auto;padding:0 16px 80px;}
+  .card{background:#fff;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.06);padding:18px 18px 12px;margin-bottom:16px;border:1px solid #eef0f3;}
+  .card h2{margin:8px 4px 12px;font-size:20px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
+  .row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:8px}
+  label{font-size:14px;color:#4a4a4a;margin-bottom:6px;display:block}
+  input[type="text"],input[type="date"],textarea,select{
+    width:100%;padding:10px 12px;border:1px solid #dde1e6;border-radius:10px;font-size:15px;background:#fff;box-sizing:border-box;
+  }
+  textarea{min-height:90px;resize:vertical;line-height:1.6}
+  .hint{color:#6a727a;font-size:13px;margin:0 2px 8px}
+  .muted{color:#6b6b6b}
+  table{width:100%;border-collapse:collapse;margin:8px 0 14px}
+  th,td{border:1px solid #e6e9ef;padding:10px;vertical-align:top}
+  th{background:#fafbfd;text-align:left}
+  .sticky-actions{position:sticky;bottom:0;left:0;right:0;background:rgba(255,255,255,.92);backdrop-filter:saturate(130%) blur(6px);border-top:1px solid #e6e9ef;padding:12px 16px;display:flex;gap:10px;justify-content:flex-end;align-items:center}
+  button{appearance:none;border:none;border-radius:12px;padding:12px 16px;font-size:15px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+  .primary{background:var(--bg);color:#fff}
+  .outline{background:#fff;color:#1f2328;border:1px solid #d0d7de}
+  footer{max-width:1040px;margin:0 auto;padding:0 16px 22px;color:#7a828a;font-size:12px}
+  .kicker{font-size:13px;color:#7a7a7a;margin:2px 0 10px}
+  .pill{display:inline-block;border:1px solid #d0d7de;border-radius:999px;padding:2px 10px;font-size:12px;color:#5a5a5a;margin-right:6px}
+</style>
+</head>
+<body>
+  <header>
+    <h1>教育科技展（edtech.tw）｜觀展規劃學習單（小組）</h1>
+    <p>固定六大策展角度：Theme / Narrative / Objects / Space / Experience / Promotion（可線上填寫，完成後一鍵下載 Word 檔）</p>
+  </header>
+  <main>
+    <section class="card">
+      <div class="kicker">0. 基本資料</div>
+      <div class="row">
+        <div>
+          <label>小組名稱</label>
+          <input id="group" type="text" placeholder="第一組">
+        </div>
+        <div>
+          <label>組長與組員（逗號分隔）</label>
+          <input id="members" type="text" placeholder="王小明（組長）, 李小華, 陳O安">
+        </div>
+      </div>
+      <div class="row-3">
+        <div>
+          <label>系級／課程名稱</label>
+          <input id="course" type="text" placeholder="教科系四年級／教育策展與實踐">
+        </div>
+        <div>
+          <label>觀展日期</label>
+          <input id="date" type="date">
+        </div>
+        <div>
+          <label>觀展時間（起—訖）</label>
+          <input id="time" type="text" placeholder="10:00 — 13:30">
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label>主要觀察的展區／場域</label>
+          <input id="zone" type="text" placeholder="例如：AI進行式專區、技職教育館、親子共學園、人才充電站、樂齡數位生活等">
+        </div>
+        <div>
+          <label>其他參觀展區，請補充。</label>
+          <input id="otherZone" type="text" placeholder="（選填）若還有其他展區想對照觀察，請填寫">
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Part A｜展前任務設定</h2>
+      <p class="hint">出發前先寫，鎖定觀察焦點與分工方式</p>
+      <div class="row">
+        <div>
+          <label>我們此行的「策展學習目標」是什麼？（至少兩點）</label>
+          <textarea id="goal" placeholder="例：觀察AI議題如何轉譯給教師端｜觀察大型展會如何設計動線與視覺焦點｜觀察互動區如何讓觀眾停留"></textarea>
+        </div>
+        <div>
+          <label>我們關注的主要觀眾／利害關係人是誰？為何？</label>
+          <textarea id="audience" placeholder="例：教師／學校行政／家長／技職訓練／樂齡…我們要看展方如何跟這類觀眾說話"></textarea>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label>小組分工（記錄／攝影／體驗／時間控管）</label>
+          <textarea id="roles" placeholder="請指派到人與任務說明"></textarea>
+        </div>
+        <div>
+          <label>我們預計蒐集的素材（勾選與說明）</label>
+          <textarea id="assets" placeholder="展板照片、動線示意、互動紀錄、口述重點、DM/QR、活動資訊…"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Part B｜現場觀察紀錄（固定六大策展角度）</h2>
+      <p class="hint">每一欄請至少填 2–3 點具體觀察（寫「觀眾怎麼被影響」而非只有「展品是什麼」）</p>
+
+      <div class="pill">Theme</div>
+      <label>1. 主題（Theme）— 展覽的靈魂與方向</label>
+      <textarea id="theme" placeholder="主張是否清楚？一句話能否說完？如何對應教育現場痛點？"></textarea>
+
+      <div class="pill">Narrative</div>
+      <label>2. 敘事（Narrative）— 如何講出（讓觀眾理解）展覽的故事</label>
+      <textarea id="narrative" placeholder="用哪種故事線？問題→解法、生活情境、未來願景→現在案例？展版、視覺、口述是否一致？"></textarea>
+
+      <div class="pill">Objects</div>
+      <label>3. 展品（Objects）— 支撐主題的實物與證據</label>
+      <textarea id="objects" placeholder="展示的是產品、情境還是證據？展品與主題連結清楚嗎？資訊量是否友善？"></textarea>
+
+      <div class="pill">Space</div>
+      <label>4. 空間（Space）— 動線與視覺的整合</label>
+      <textarea id="space" placeholder="入口抓人點？行走路線是否自然？停留點／休憩點？指標系統清楚嗎？"></textarea>
+
+      <div class="pill">Experience</div>
+      <label>5. 體驗（Experience）— 觀眾如何被引導與互動</label>
+      <textarea id="experience" placeholder="有哪些可操作的互動？導覽／講解如何增能理解？互動是否真的連回學習情境？"></textarea>
+
+      <div class="pill">Promotion</div>
+      <label>6. 宣傳（Promotion）— 吸引觀眾入場的策略</label>
+      <textarea id="promotion" placeholder="現場誘因（活動、抽獎、福利）、不同對象的話術、展後延伸（加入LINE、報名、媒合）"></textarea>
+    </section>
+
+    <section class="card">
+      <h2>Part C｜離場前 5 分鐘小結（小組共識）</h2>
+      <div class="row">
+        <div>
+          <label>我們最想抄回系上的 1 招（為什麼）</label>
+          <textarea id="take" placeholder="請具體描述可複製做法"></textarea>
+        </div>
+        <div>
+          <label>我們一定要避免的 1 件事（為什麼）</label>
+          <textarea id="avoid" placeholder="請具體描述問題與原因"></textarea>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-actions">
+    <button class="outline" onclick="window.print()">列印紙本</button>
+    <button class="primary" onclick="exportToWord()">下載為 Word 檔</button>
+  </div>
+
+  <footer>
+    本頁為純前端頁面，可離線使用；建議以 Chrome/Edge 開啟。完成填寫後按「下載為 Word 檔」。若無法下載，請允許本頁的下載或彈出視窗。
+  </footer>
+
+<script>
+  function v(id){ return (document.getElementById(id)?.value || "").replace(/\\n/g,"<br>"); }
+  function exportToWord(){
+    const today = new Date().toISOString().slice(0,10);
+    const docHTML = `
+    <html xmlns:o='urn:schemas-microsoft-com:office:office'
+          xmlns:w='urn:schemas-microsoft-com:office:word'
+          xmlns='http://www.w3.org/TR/REC-html40'>
+    <head><meta charset='utf-8'><title>教育科技展｜觀展規劃學習單（小組）</title>
+    <style>
+      body{font-family:"微軟正黑體","Noto Sans TC",Arial,sans-serif;line-height:1.6}
+      h1{font-size:18pt;margin:0 0 8pt}
+      h2{font-size:14pt;margin:14pt 0 6pt}
+      table{width:100%;border-collapse:collapse;margin:8pt 0}
+      th,td{border:1px solid #999;padding:6pt;vertical-align:top;font-size:11pt}
+      th{background:#f2f2f2;text-align:left}
+      .meta td{border:none;padding:2pt 4pt}
+      .muted{color:#666}
+    </style></head>
+    <body>
+      <h1>教育科技展｜觀展規劃學習單（小組）</h1>
+      <table class="meta">
+        <tr><td><strong>小組名稱：</strong>${v('group')}</td><td><strong>組長與組員：</strong>${v('members')}</td></tr>
+        <tr><td><strong>系級／課程：</strong>${v('course')}</td><td><strong>觀展日期：</strong>${v('date') || today}　<strong>時間：</strong>${v('time')}</td></tr>
+        <tr><td><strong>主要觀察的展區／場域：</strong>${v('zone')}</td><td><strong>其他參觀展區：</strong>${v('otherZone')}</td></tr>
+      </table>
+
+      <h2>Part A｜展前任務設定</h2>
+      <table>
+        <tr><th style="width:30%">策展學習目標</th><td>${v('goal')}</td></tr>
+        <tr><th>關注的觀眾／利害關係人</th><td>${v('audience')}</td></tr>
+        <tr><th>小組分工</th><td>${v('roles')}</td></tr>
+        <tr><th>預計蒐集的素材</th><td>${v('assets')}</td></tr>
+      </table>
+
+      <h2>Part B｜現場觀察紀錄（六大策展角度）</h2>
+      <table>
+        <tr><th style="width:22%">1. 主題（Theme）</th><td>${v('theme')}</td></tr>
+        <tr><th>2. 敘事（Narrative）</th><td>${v('narrative')}</td></tr>
+        <tr><th>3. 展品（Objects）</th><td>${v('objects')}</td></tr>
+        <tr><th>4. 空間（Space）</th><td>${v('space')}</td></tr>
+        <tr><th>5. 體驗（Experience）</th><td>${v('experience')}</td></tr>
+        <tr><th>6. 宣傳（Promotion）</th><td>${v('promotion')}</td></tr>
+      </table>
+
+      <h2>Part C｜離場前 5 分鐘小結</h2>
+      <table>
+        <tr><th style="width:30%">最想抄回系上的 1 招（為什麼）</th><td>${v('take')}</td></tr>
+        <tr><th>一定要避免的 1 件事（為什麼）</th><td>${v('avoid')}</td></tr>
+      </table>
+    </body></html>`;
+
+    const blob = new Blob(['\ufeff', docHTML], { type: "application/msword" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    const filename = `教育科技展_觀展規劃學習單_${(document.getElementById('group').value||'小組')}.doc`;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(()=>{ URL.revokeObjectURL(url); a.remove(); }, 500);
+  }
+</script>
+</body>
+</html>
